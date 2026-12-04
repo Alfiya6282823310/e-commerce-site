@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f0e8"/>
+      <stop offset="100%" stop-color="#e5ded2"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3c3c3a"/>
+      <stop offset="28%" stop-color="#4e4e4b"/>
+      <stop offset="72%" stop-color="#292927"/>
+      <stop offset="100%" stop-color="#1d1d1b"/>
+    </linearGradient>
+    <linearGradient id="topCap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#52524f"/>
+      <stop offset="100%" stop-color="#2c2c2a"/>
+    </linearGradient>
+    <linearGradient id="pedestalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d7cfc1"/>
+    </linearGradient>
+    <pattern id="grillePattern" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.1" fill="#171715"/>
+    </pattern>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dx="16" dy="22" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="800" height="800" fill="url(#bgGrad)"/>
+
+  <!-- Soft sunlight beam -->
+  <polygon points="0,0 440,0 800,560 800,800 240,800" fill="#ffffff" opacity="0.16"/>
+
+  <!-- Stone pedestal -->
+  <rect x="170" y="590" width="460" height="110" rx="8" fill="url(#pedestalGrad)"/>
+  <ellipse cx="400" cy="596" rx="145" ry="22" fill="#161513" opacity="0.16"/>
+
+  <!-- Speaker Cylinder -->
+  <g filter="url(#softShadow)">
+    <!-- Bottom bevel -->
+    <path d="M275,555 C275,585 525,585 525,555 L525,575 C525,602 275,602 275,575 Z" fill="#1a1a18"/>
+    <!-- Main Aluminum Cylinder -->
+    <rect x="275" y="195" width="250" height="365" rx="12" fill="url(#bodyGrad)"/>
+    <!-- Acoustic Woven Grille Band -->
+    <rect x="275" y="255" width="250" height="255" fill="#242422"/>
+    <rect x="275" y="255" width="250" height="255" fill="url(#grillePattern)" opacity="0.85"/>
+    <!-- Subtle cylindrical highlight over grille -->
+    <rect x="275" y="255" width="250" height="255" fill="url(#bodyGrad)" opacity="0.28"/>
+
+    <!-- Top Control Rim -->
+    <ellipse cx="400" cy="198" rx="125" ry="28" fill="url(#topCap)" stroke="#636360" stroke-width="1.5"/>
+    <ellipse cx="400" cy="198" rx="95" ry="19" fill="#232321"/>
+    <!-- Terracotta Mute/Accent Dot -->
+    <circle cx="400" cy="198" r="7" fill="#c85a32"/>
+    <!-- Subtle status LED -->
+    <circle cx="400" cy="535" r="3" fill="#f4b69e"/>
+  </g>
+</svg>

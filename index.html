@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLIS — Modern Everyday Goods</title>
+  <meta name="description" content="Thoughtfully engineered workspace, living, and carry essentials. Clean static e-commerce storefront ready for GitHub Pages.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Complimentary carbon-neutral shipping on orders over <span>$75</span> · Autumn 2026 Collection
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="SOLIS Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>SOLIS</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#shop" class="nav-link">Shop All</a>
+        <a href="#story" class="nav-link">Our Craft</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" type="button" aria-label="Toggle product search" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button class="cart-trigger" id="cartToggle" type="button" aria-label="Open shopping cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-bar-panel" id="searchPanel">
+      <div class="container">
+        <div class="search-input-wrap">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="searchInput" placeholder="Search desk lamps, ceramics, keyboards, carry..." aria-label="Search products">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-eyebrow">
+              <span>New Release</span> · <span>Edition 04</span>
+            </div>
+            <h1 class="hero-title">
+              Quietly <em>crafted</em> objects for everyday rituals.
+            </h1>
+            <p class="hero-subtitle">
+              Tactile desk tools, hand-thrown stoneware, and travel gear built from anodized aluminum, kiln-fired ceramic, and waxed canvas.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#shop" class="btn btn-primary">
+                Explore Collection
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#story" class="btn btn-secondary">Our Materials</a>
+            </div>
+
+            <div class="hero-metrics">
+              <div>
+                <div class="metric-value">4.9 / 5</div>
+                <div class="metric-label">1,800+ verified reviews</div>
+              </div>
+              <div>
+                <div class="metric-value">5-Year</div>
+                <div class="metric-label">Hardware warranty</div>
+              </div>
+              <div>
+                <div class="metric-value">100%</div>
+                <div class="metric-label">Recyclable packaging</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-image-frame">
+              <img src="assets/hero-banner.jpg" alt="Sunlit minimalist oak desk featuring a matte terracotta lamp, ceramic carafe, and wireless keyboard">
+            </div>
+            <div class="hero-floating-card">
+              <span class="floating-dot" aria-hidden="true"></span>
+              <div>
+                <div class="floating-card-title">Studio Desk Bundle</div>
+                <div class="floating-card-sub">Ships in 24 hrs · Save $35</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Propositions -->
+    <section class="trust-strip" aria-label="Store Benefits">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <div>
+              <div class="trust-title">Free Express Delivery</div>
+              <div class="trust-desc">Carbon-neutral shipping over $75</div>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="trust-title">5-Year Guarantee</div>
+              <div class="trust-desc">Repairable modular construction</div>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="1 4 1 10 7 10"></polyline>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="trust-title">30-Day Home Trial</div>
+              <div class="trust-desc">Zero-hassle returns & exchanges</div>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="trust-title">Small-Batch Crafted</div>
+              <div class="trust-desc">Individually inspected before dispatch</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Collections -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Curated Worlds</div>
+            <h2 class="section-title">Shop by Environment</h2>
+          </div>
+          <a href="#shop" class="btn btn-secondary btn-sm">View Full Catalog</a>
+        </div>
+
+        <div class="collections-grid">
+          <a href="#shop" class="collection-card" data-jump-category="workspace">
+            <img src="assets/product-keyboard.jpg" alt="Minimalist wireless mechanical keyboard">
+            <div class="collection-content">
+              <div>
+                <div class="collection-label">01 · Desk &amp; Focus</div>
+                <h3 class="collection-name">Workspace</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="collection-card" data-jump-category="living">
+            <img src="assets/product-carafe.jpg" alt="Matte ceramic pour-over coffee carafe">
+            <div class="collection-content">
+              <div>
+                <div class="collection-label">02 · Kitchen &amp; Sound</div>
+                <h3 class="collection-name">Living</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="collection-card" data-jump-category="carry">
+            <img src="assets/product-tote.jpg" alt="Waxed canvas and leather tote bag">
+            <div class="collection-content">
+              <div>
+                <div class="collection-label">03 · Transit &amp; Travel</div>
+                <h3 class="collection-name">Daily Carry</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Signature Objects</div>
+            <h2 class="section-title">Featured Goods</h2>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter products by category">
+            <button class="filter-pill is-active" data-filter="all" type="button">All (6)</button>
+            <button class="filter-pill" data-filter="workspace" type="button">Workspace</button>
+            <button class="filter-pill" data-filter="living" type="button">Living</button>
+            <button class="filter-pill" data-filter="carry" type="button">Carry</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Product 1 -->
+          <article class="product-card" data-category="workspace" data-id="arc-lamp" data-name="Arc Architectural Lamp" data-price="148" data-img="assets/product-lamp.jpg">
+            <div class="product-media">
+              <img src="assets/product-lamp.jpg" alt="Arc Architectural Lamp in matte terracotta">
+              <span class="product-badge badge-accent">Bestseller</span>
+              <button class="product-quick-add" type="button">Quick Add — $148</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-row">
+                <span>Workspace</span>
+                <span class="product-rating">★ 4.9</span>
+              </div>
+              <h3 class="product-title">Arc Architectural Lamp</h3>
+              <p class="product-desc">Dimmable 2700K–4500K LED task light in brushed aluminum and terracotta.</p>
+              <div class="product-footer">
+                <span class="product-price">$148</span>
+                <div class="swatch-group" aria-label="Color options">
+                  <button class="swatch-btn is-selected" type="button" style="background-color: #c85a32;" data-color="Terracotta" aria-label="Terracotta"></button>
+                  <button class="swatch-btn" type="button" style="background-color: #2b2a28;" data-color="Obsidian" aria-label="Obsidian"></button>
+                  <button class="swatch-btn" type="button" style="background-color: #d8d2c7;" data-color="Warm Sand" aria-label="Warm Sand"></button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card" data-category="workspace" data-id="k65-keyboard" data-name="K65 Tactile Keyboard" data-price="165" data-img="assets/product-keyboard.jpg">
+            <div class="product-media">
+              <img src="assets/product-keyboard.jpg" alt="K65 compact wireless mechanical keyboard">
+              <span class="product-badge">New</span>
+              <button class="product-quick-add" type="button">Quick Add — $165</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-row">
+                <span>Workspace</span>
+                <span class="product-rating">★ 4.9</span>
+              </div>
+              <h3 class="product-title">K65 Tactile Keyboard</h3>
+              <p class="product-desc">Gasket-mounted 65% wireless mechanical keyboard with PBT keycaps.</p>
+              <div class="product-footer">
+                <span class="product-price">$165</span>
+                <div class="swatch-group" aria-label="Color options">
+                  <button class="swatch-btn is-selected" type="button" style="background-color: #ebe6dc;" data-color="Chalk" aria-label="Chalk"></button>
+                  <button class="swatch-btn" type="button" style="background-color: #2f3133;" data-color="Graphite" aria-label="Graphite"></button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card" data-category="living" data-id="stone-carafe" data-name="Kiln Ceramic Carafe" data-price="64" data-img="assets/product-carafe.jpg">
+            <div class="product-media">
+              <img src="assets/product-carafe.jpg" alt="Kiln Ceramic Pour-Over Carafe">
+              <span class="product-badge">Small Batch</span>
+              <button class="product-quick-add" type="button">Quick Add — $64</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-row">
+                <span>Living</span>
+                <span class="product-rating">★ 4.8</span>
+              </div>
+              <h3 class="product-title">Kiln Ceramic Carafe</h3>
+              <p class="product-desc">Hand-glazed stoneware dripper &amp; 500ml server designed for clean extraction.</p>
+              <div class="product-footer">
+                <span class="product-price">$64</span>
+                <div class="swatch-group" aria-label="Color options">
+                  <button class="swatch-btn is-selected" type="button" style="background-color: #ede6da;" data-color="Raw Cream" aria-label="Raw Cream"></button>
+                  <button class="swatch-btn" type="button" style="background-color: #7c756c;" data-color="Ash Grey" aria-label="Ash Grey"></button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card" data-category="living" data-id="monolith-speaker" data-name="Monolith Acoustic Speaker" data-price="190" data-img="assets/product-speaker.svg">
+            <div class="product-media">
+              <img src="assets/product-speaker.svg" alt="Monolith portable anodized aluminum speaker">
+              <span class="product-badge badge-accent">Top Rated</span>
+              <button class="product-quick-add" type="button">Quick Add — $190</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-row">
+                <span>Living</span>
+                <span class="product-rating">★ 5.0</span>
+              </div>
+              <h3 class="product-title">Monolith Acoustic Speaker</h3>
+              <p class="product-desc">360° room-filling sound in bead-blasted aluminum with 24-hour battery life.</p>
+              <div class="product-footer">
+                <span class="product-price">$190</span>
+                <div class="swatch-group" aria-label="Color options">
+                  <button class="swatch-btn is-selected" type="button" style="background-color: #2b2b2b;" data-color="Charcoal" aria-label="Charcoal"></button>
+                  <button class="swatch-btn" type="button" style="background-color: #c2bbb0;" data-color="Silver" aria-label="Silver"></button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card" data-category="carry" data-id="field-tote" data-name="Field Waxed Tote" data-price="128" data-img="assets/product-tote.jpg">
+            <div class="product-media">
+              <img src="assets/product-tote.jpg" alt="Field Waxed Canvas and Leather Tote">
+              <button class="product-quick-add" type="button">Quick Add — $128</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-row">
+                <span>Carry</span>
+                <span class="product-rating">★ 4.9</span>
+              </div>
+              <h3 class="product-title">Field Waxed Tote</h3>
+              <p class="product-desc">Weather-resistant 18oz Scottish waxed canvas with padded 16" laptop sleeve.</p>
+              <div class="product-footer">
+                <span class="product-price">$128</span>
+                <div class="swatch-group" aria-label="Color options">
+                  <button class="swatch-btn is-selected" type="button" style="background-color: #45473c;" data-color="Olive Charcoal" aria-label="Olive Charcoal"></button>
+                  <button class="swatch-btn" type="button" style="background-color: #7c5238;" data-color="Saddle Tan" aria-label="Saddle Tan"></button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card" data-category="carry" data-id="nomad-tumbler" data-name="Nomad Ceramic Tumbler" data-price="38" data-img="assets/product-tumbler.jpg">
+            <div class="product-media">
+              <img src="assets/product-tumbler.jpg" alt="Nomad insulated matte sand tumbler">
+              <span class="product-badge">Essential</span>
+              <button class="product-quick-add" type="button">Quick Add — $38</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-row">
+                <span>Carry</span>
+                <span class="product-rating">★ 4.8</span>
+              </div>
+              <h3 class="product-title">Nomad Ceramic Tumbler</h3>
+              <p class="product-desc">Double-wall vacuum steel with internal ceramic coating for zero metallic taste.</p>
+              <div class="product-footer">
+                <span class="product-price">$38</span>
+                <div class="swatch-group" aria-label="Color options">
+                  <button class="swatch-btn is-selected" type="button" style="background-color: #d7cec0;" data-color="Dune Sand" aria-label="Dune Sand"></button>
+                  <button class="swatch-btn" type="button" style="background-color: #1e3a34;" data-color="Forest" aria-label="Forest"></button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Craftsmanship Story -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="story-box">
+          <div>
+            <div class="section-kicker">Material Philosophy</div>
+            <h2 class="section-title">Designed to age with grace, never replaced lightly.</h2>
+            <p class="story-text">
+              Every SOLIS object begins with honest materials—anodized aerospace aluminum, vegetable-tanned leather, and mineral clay glazes—engineered for quiet longevity on your desk and in your home.
+            </p>
+            <div class="story-pillars">
+              <div class="pillar-card">
+                <strong>Zero Planned Obsolescence</strong>
+                <span>Modular switches, replaceable batteries, and standardized fasteners.</span>
+              </div>
+              <div class="pillar-card">
+                <strong>Climate-Neutral Transit</strong>
+                <span>100% molded pulp &amp; FSC-certified paper packaging.</span>
+              </div>
+            </div>
+            <a href="#shop" class="btn btn-secondary">Shop Permanent Collection</a>
+          </div>
+
+          <div class="story-image">
+            <img src="assets/product-lamp.jpg" alt="Detail of matte terracotta and brushed aluminum lamp craftsmanship">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Community Notes</div>
+            <h2 class="section-title">Loved by Designers &amp; Makers</h2>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“The Arc Lamp transformed my late-night studio sessions. The warm dimming dial feels like analog camera hardware.”</p>
+            <div class="review-author">Elena R. — Industrial Designer</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Typing on the K65 feels effortless and deeply satisfying. Clean enough for a minimalist desk without sacrificing battery.”</p>
+            <div class="review-author">Marcus T. — Software Architect</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“The Field Tote holds my 16-inch laptop, camera, and water bottle while still standing upright beside my chair.”</p>
+            <div class="review-author">Priya N. — Creative Director</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="newsletter-copy">
+            <div class="section-kicker">Studio Dispatch</div>
+            <h2 class="section-title">Early access to small-batch drops.</h2>
+            <p>Receive quiet notes on new releases and 10% off your first order. No spam, ever.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="you@example.com" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>SOLIS</span>
+          </a>
+          <p class="footer-brand-desc">
+            Tactile workspace, living, and carry goods engineered for calm daily routines. Static HTML/CSS storefront ready for GitHub Pages.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Shop</h3>
+          <ul class="footer-links">
+            <li><a href="#shop">All Products</a></li>
+            <li><a href="#collections">Workspace</a></li>
+            <li><a href="#collections">Living &amp; Audio</a></li>
+            <li><a href="#collections">Daily Carry</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Studio</h3>
+          <ul class="footer-links">
+            <li><a href="#story">Material Philosophy</a></li>
+            <li><a href="#reviews">Customer Stories</a></li>
+            <li><a href="#top">5-Year Warranty</a></li>
+            <li><a href="#top">Sustainability Report</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Support</h3>
+          <ul class="footer-links">
+            <li><a href="#top">Shipping &amp; Returns</a></li>
+            <li><a href="#top">Track Your Order</a></li>
+            <li><a href="#top">Care Guide</a></li>
+            <li><a href="mailto:hello@solisgoods.example">hello@solisgoods.example</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SOLIS Goods Studio. Built with pure HTML, CSS &amp; Vanilla JS.</span>
+        <span>Ready for GitHub Pages Hosting</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Your Bag</h2>
+      <button class="icon-btn" id="closeCartBtn" type="button" aria-label="Close shopping bag">✕</button>
+    </div>
+
+    <div class="shipping-progress">
+      <div id="shippingMessage">Add <strong>$75</strong> more for complimentary express shipping.</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingFill"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Populated dynamically by app.js -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span class="subtotal-label">Subtotal</span>
+        <span class="subtotal-amount" id="cartSubtotal">$0</span>
+      </div>
+      <p class="subtotal-note">Taxes and shipping calculated at checkout.</p>
+      <button class="btn btn-primary btn-full" id="checkoutBtn" type="button">Checkout Demo</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
